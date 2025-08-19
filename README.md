@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Abdisalam Salad Ali</h1>
+<h1 align="center">Hi 👋, I'm Abdisalam Salad Ali </h1>
 <h3 align="center">A passionate frontend developer</h3>
 
 - 🌱 I’m currently learning **java script**
